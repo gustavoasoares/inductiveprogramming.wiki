@@ -1,9 +1,11 @@
-# Description of inductive programming benchmarks
+## Description of inductive programming benchmarks
 
-## ProgramTransformation folder
+### DataWrangling folder
+This folder contains scenarios of data wrangling tasks performed by end users. 
 
-This folder contains scenarios of repetitive program transformations applied by software developers. Inductive programming techniques can automate this repetitive task using examples of the desired transformation. 
+### ProgramTransformation folder
 
+This folder contains scenarios of repetitive program transformations applied by software developers. 
 * [CSharpRepetitiveChanges](CsharpRepetitiveChanges)
 
 
